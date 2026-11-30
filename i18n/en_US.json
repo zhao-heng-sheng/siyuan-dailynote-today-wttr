@@ -315,6 +315,11 @@
       "button": "Update",
       "text": "Update the status of the notebook when the notebook configuration changes",
       "title": "Update Status"
+    },
+    "QWeatherKey": {
+      "title": "QWeather API KEY",
+      "text": "Primary weather source. Provide a QWeather API KEY for accurate weather in China; leave empty to fall back to Open-Meteo. The KEY is stored locally only.",
+      "placeholder": "e.g. 32-character API KEY"
     }
   },
   "SettingGroups": {

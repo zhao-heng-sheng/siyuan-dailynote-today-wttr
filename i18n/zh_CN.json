@@ -309,6 +309,11 @@
       "button": "更新",
       "text": "在笔记本配置发生变化的时候更新其状态",
       "title": "更新状态"
+    },
+    "QWeatherKey": {
+      "title": "和风天气 API KEY",
+      "text": "首选天气数据源。填写和风天气的 API KEY 后可获得准确的国内天气；留空则回退到 Open-Meteo。KEY 仅保存在本地，不会上传。",
+      "placeholder": "例如 32 位 API KEY"
     }
   },
   "SettingGroups": {
