@@ -1,0 +1,341 @@
+{
+  "Blacklist": {
+    "name": "Blacklist",
+    "toggle": "Add to blacklist",
+    "update": "Update blacklist"
+  },
+  "ChangeLog": {
+    "file": "CHANGELOG_en_US",
+    "name": "ChangeLog"
+  },
+  "CompleteMsg": {
+    "AllMerge": "All duplicate diaries have been merged into the main diary",
+    "DeleteDup": "All duplicate diaries have been deleted",
+    "SmartMerge": "Duplicate diaries have been smartly merged into the main diary",
+    "TrashDup": "Duplicate diaries have been moved to the trash bin"
+  },
+  "ConflictDiary": {
+    "AutoMerge": "Auto merge",
+    "CompleteMsg": {
+      "AllMerge": "Merge all duplicate diaries into the main diary",
+      "DeleteDup": "Deleted all duplicate diaries",
+      "SmartMerge": "Intelligently merge duplicate diaries into the main diary",
+      "TrashDup": "Moved the duplicate diaries to the recycle bin"
+    },
+    "HeadingMarkdown": "# Duplicate diaries are listed below",
+    "fail": "Fail due to unknown reason, please merge them manually",
+    "part1": [
+      "#### Note: Duplicate daily notes detected",
+      "Conflict files are listed below, the last line, indicated in bold, represents the earliest dailynote and will be treated as the main dailynote for auto-handeling",
+      "| Document ID | Title | Created | Updated | Notebook |",
+      "| --- | --- | --- | --- | --- |"
+    ],
+    "part2": [
+      "- **Why does this happen?**",
+      "    You may have created a daily note on another device before and then created a daily note on this device, resulting in a synchronization conflict.",
+      "- **How to solve it manually?**",
+      "    Please merge and delete redundant diaries manually: Open today's daily note, locate the daily note document, and the conflicting document will be nearby.",
+      "- **What do the following buttons mean?**",
+      "    Auto-handeling method, please refer to the plugin documentation for details."
+    ],
+    "part3": [
+      "<p style=\"color: red\">",
+      "We found that in addition to the dailynote document conflict, the parent document at the upper level seems to be in conflict as well, the \"Auto Handler\" <b>cannot handle this complexity of merging document trees</b>.",
+      "</p>",
+      "<p style=\"color: red\">",
+      "<u>You can still to use the \"Auto Handler\" feature</u>, while it is <b>recommended</b> that you <b>manually deal with duplicate parent documents</b> after auto-handling.",
+      "</p>"
+    ],
+    "success": "Success"
+  },
+  "ContextMenu": {
+    "PruneResv": "Prune bad reservation"
+  },
+  "Create": "Create daily note",
+  "DeReserveMenu": {
+    "Success": "Cancel reservation success!",
+    "name": "Cancel Reservation"
+  },
+  "DailyNoteView": {
+    "AllNotebooks": "All notebooks",
+    "Apply": "Apply",
+    "Calendar": "Calendar",
+    "Cancel": "Cancel",
+    "Content": "Content",
+    "CreateDailyNote": "Create Daily Note",
+    "CreateFailed": "Failed to create Daily Note. Please try again.",
+    "Creating": "Creating…",
+    "Daily": "Daily",
+    "DailyHint": "Keep dates without a Daily Note",
+    "Duplicate": "Duplicate",
+    "DuplicateHint": "This date and notebook have multiple Daily Notes. The earliest-created document is shown by default",
+    "ExistingOnly": "Existing only",
+    "ExistingOnlyHint": "Skip dates without a Daily Note",
+    "HasContent": "with notes",
+    "Missing": "Missing",
+    "MissingHint": "Browsing does not create a document; only this button writes",
+    "Month": "Month",
+    "NotebookStatus": "Note status",
+    "Open": "Open",
+    "OpenDuplicateDocs": "Open duplicate docs",
+    "OpenView": "Open Daily Note View",
+    "SearchNotebooks": "Search notebooks…",
+    "SelectMonth": "Select a month",
+    "Selected": "selected",
+    "Single": "Single",
+    "SingleDay": "Day",
+    "SingleDayHint": "Keep one date and view selected notebooks",
+    "Timeline": "Timeline",
+    "TimelineHint": "Keep one notebook and browse dates",
+    "Today": "Today",
+    "Multi": "Multiple",
+    "NoExistingNotes": "This notebook has no Daily Notes",
+    "Retry": "Retry",
+    "SwitchToDaily": "Switch to Daily to choose a date and create one",
+    "Week": "Week",
+    "Year": "Year",
+    "exists": "Exists",
+    "title": "Daily Note View"
+  },
+  "DockReserve": {
+    "PopupResv": "Inspect reservations",
+    "arial": "Daily Note Today Reservations",
+    "collapse": "collapse",
+    "emptyContent": "No related content found",
+    "expand": "expand",
+    "min": "minimize",
+    "refresh": "refresh",
+    "title": "Reservations"
+  },
+  "InvalidDefaultNotebook": "<p>Sory, but the plugin was unable to find the default notebook; it may be due to an incorrect ID configuration, or the corresponding notebook has been closed by you.</p>\n<p>We suggest that you carefully check the settings of the plugin.</p>",
+  "MoveMenu": {
+    "Move": "Move to",
+    "NotLi": "Only support moving entrie list, instead of signle list item!",
+    "NotMoveDiary": "Don't move daily note itself!",
+    "VerIssue": "Current version dose not support \"Move Blocks\" function (≥ 2.8.8))"
+  },
+  "Msg": {
+    "PruneResv": "Pruned",
+    "Resv404": "<h3>Ooops!??</h3><p>It should have been reservation blocks here, but the blocks are not found</p><p>Maybe they were deleted or the notebook is closed</p>"
+  },
+  "Name": "Daily Note Today",
+  "NewDay": [
+    "Today is ",
+    "plugin up to date"
+  ],
+  "NewVer": " new version",
+  "Open": "Open daily note",
+  "ReserveMenu": {
+    "Date404": "No date time found for reserving!",
+    "DateInvalid": "is not a valid date!",
+    "DatePast": "Can not reserve for past time!",
+    "Match": "Matched date",
+    "Success": "Reservation success!",
+    "Title": "Reserve this block to",
+    "name": "Reserve this block"
+  },
+  "SetPastDN": {
+    "button": {
+      "end": "🎉 Exit!",
+      "start": "🚀 Start setting!"
+    },
+    "hint": {
+      "end": "✅ All settings complete!",
+      "going": "🕑 Setting in progress...",
+      "initial": "📚 The plugin has automatically detected the earliest date of the diaries in all notebooks.<br/> 🚀 You can now click the 'Start' button to add custom attributes to all diaries within this time range.<br/> ⚙️ If you think the automatically detected start date is incorrect, you can manually set it by clicking on the cell in the 'Start Date' column."
+    },
+    "setdate": {
+      "error": "Incorrect date format",
+      "title": "Manually set the start date"
+    },
+    "thead": [
+      "Notebook",
+      "Start Date<span style=\"font-size: 0.8em;\">(click to set manually)</span>",
+      "Number of DNs",
+      "Enable"
+    ],
+    "title": "Add document attribute to past daily notes"
+  },
+  "HeroMsg": {
+    "disabled": "Please enable \"Insert weather / date card for new daily notes\" in settings first",
+    "failed": "Failed to update the weather card, see console for details",
+    "noDoc": "Today's daily note not found, please create it first",
+    "ok": "Weather card updated",
+    "insertFailed": "Failed to insert the weather card, see console for details"
+  },
+  "RefreshHero": "Update today's weather card",
+  "Setting": {
+    "AutoHandleDuplicateMethod": {
+      "options": {
+        "AllMerge": "Merge all",
+        "DeleteDup": "Delete directly",
+        "None": "Manually  handle",
+        "SmartMerge": "Merge smartly",
+        "TrashDup": "Move to trash"
+      },
+      "text": "Automatically handel with duplicate daily notes while detected, without popup dialog<br/>\nDefault: Popup dialog and let user manually choose the method.<br/>\n<b>If not 'Manually  handle'</b>, auto-handle with the duplicate daily notes with the selected method.",
+      "title": "Auto-handle duplicates' method"
+    },
+    "AutoOpenAfterSync": {
+      "text": "To solve the document conflict problem caused by synchronization + automatic opening of DN, try opening DN automatically after synchronization.<br/>This feature is <b>experimental</b> and <del>lacks sufficient testing, so please use it at your discretion.</del><br/><b>Practical tests shown it not very useful, not recommended </b>",
+      "title": "Auto create DN only after synchronization <span style=\"font-weight: bold; color: color: var(--b3-theme-primary)\">🧪Experimental Features</span>"
+    },
+    "DefaultNotebook": {
+      "placeholder": "Please copy from notebook's ID",
+      "text": "The notebook where the daily note is created by default, use the first notebook if blank",
+      "title": "Default Notebook ID"
+    },
+    "DailyNoteViewLaneMinWidth": {
+      "invalid": "Please enter a valid CSS length, e.g. 30rem, 360px, 30em, 50vw, 80%",
+      "placeholder": "e.g. 30rem or 360px",
+      "text": "Minimum width for each lane in Daily Note View multi-lane note mode. Supports px, rem, em, vw, %",
+      "title": "Daily Note View lane min width"
+    },
+    "DisableAutoCreateOnMobile": {
+      "text": "This feature is mainly to avoid the problem of inconvenient handling when generating conflict diaries in mobile; if this option is turned on, \"Open Today's Diary Automatically\" will not work on mobile.",
+      "title": "Disable Auto Create Diary On Mobile"
+    },
+    "EnableDailyNoteHero": {
+      "text": "When a new daily note is created, insert a header card with weather, weekday and lunar calendar / festivals at the top of the document. The card is made of native blocks, so you can edit or delete it anytime.",
+      "title": "Insert weather / date card for new daily notes"
+    },
+    "EnableMove": {
+      "text": "When enabled, the \"Move Block\" item will be added to the menu after clicking on the block icon",
+      "title": "Enable \"Move Block\" in menu"
+    },
+    "EnableReserve": {
+      "text": "When enabled, the \"Reserve Block\" item will be added to the menu after clicking on the block icon",
+      "title": "Enable \"Reserve Block\" in menu"
+    },
+    "EnableResvDock": {
+      "text": "When enabled, the \"Show reservations\" pannel will be added to the dock menu at the right bottom side of the dock bar",
+      "title": "Enable \"Show reservations\" in dock menu"
+    },
+    "ExpandGutterMenu": {
+      "text": "When enabled, the plugin's block menu items are expanded to appear as a separate secondary menu under the plugin menu",
+      "title": "Expand all block menu items"
+    },
+    "HighlightResv": {
+      "text": "Highlight reservation icon in dock bar when there is a reservation on the day",
+      "title": "Highlight reservation icon"
+    },
+    "HeroAutoCover": {
+      "text": "Use SiYuan's built-in title image and set the weather image of the day as the document cover. An existing cover will not be overwritten.",
+      "title": "Auto set title image (built-in)"
+    },
+    "HeroAutoIcon": {
+      "text": "Use SiYuan's built-in document icon and set it to the weather emoji of the day. An existing icon will not be overwritten.",
+      "title": "Auto set document icon (weather emoji)"
+    },
+    "HeroImageBase": {
+      "placeholder": "e.g. https://cdn.example.com/weather",
+      "text": "Prefix of your image CDN for covers. Leave blank to use the base value in asset/weather/images.json. Image path rule is \"prefix/category/filename.jpg\".",
+      "title": "Cover image CDN (optional)"
+    },
+    "HeroRefresh": {
+      "button": "Update now",
+      "text": "Regenerate the weather card for today's daily note; an existing card will be replaced",
+      "title": "Update today's card"
+    },
+    "HeroShowCalendar": {
+      "text": "Show date, weekday, lunar date, solar term and festivals in the card. Lunar date and festivals are calculated locally, no network required.",
+      "title": "Show weekday / lunar date / festivals"
+    },
+    "HeroShowWeather": {
+      "text": "Show current weather, temperature range, feels-like temperature, humidity, wind and sunrise / sunset in the card. Requires network, powered by Open-Meteo.",
+      "title": "Show weather"
+    },
+    "IconPosition": {
+      "options": {
+        "left": "Topbar left",
+        "right": "Topbar right"
+      },
+      "text": "Take effect after reloading",
+      "title": "Icon Position"
+    },
+    "NotebookBlacklist": {
+      "button": "Set it",
+      "text": "Notebook in the blacklist will not be shown in the dropdown menu. Default notebook can not be in the blacklist",
+      "title": "Notebook Blacklist"
+    },
+    "NotebookSort": {
+      "options": {
+        "custom-sort": "Same as custom sorting",
+        "doc-tree": "Same as document tree"
+      },
+      "text": "1. Same what document tree shows 2. Same the order defined in custom sorting mode",
+      "title": "Notebook Sorting Scheme"
+    },
+    "OpenOnStart": {
+      "text": "Open Today's daily note automatically when the plugin is loaded",
+      "title": "Auto-open Daily Note"
+    },
+    "AutoMatchReservationDate": {
+      "text": "When disabled, skip date recognition in the block and force the reservation confirmation window so you can select a date manually.",
+      "title": "Automatically recognize reservation dates"
+    },
+    "PopupReserveDialog": {
+      "text": "Automatically displays a confirmation window when reserving a block to ensure the date is correct.",
+      "title": "Popup Confirmation Window When Reserving a Block"
+    },
+    "ReplaceAlt5Hotkey": {
+      "text": "The plugin will override the default Alt+5 hotKey behavior in SiYuan, fixing it to open only the daily note of the default notebook set by the plugin.",
+      "title": "Override Alt+5 hotKey"
+    },
+    "ResvEmbedAt": {
+      "options": {
+        "bottom": "Bottom of the document",
+        "top": "Top of the document"
+      },
+      "text": "Insert reservations at top or bottom of today's daily note",
+      "title": "Insert reservations at"
+    },
+    "RetvType": {
+      "options": {
+        "embed": "Embed",
+        "link": "Link",
+        "ref": "Ref"
+      },
+      "text": "Target block's type for reservations, could be embed block, link, or reference",
+      "title": "Insert reservations as"
+    },
+    "SetPastDailyNoteAttr": {
+      "button": "GO!",
+      "empty": "Can not find daily notes under notebook: {{notebook}}",
+      "text": "✨ Adding the custom-dailynote attribute to past daily notes for compatibility with <span style=\"color: var(--b3-theme-primary)\">SiYuan versions prior to 2.11.1</span>.<br/>If you don't understand what this button is for, it is recommended that you press it, and it won't bring you any extra trouble!<br/> Note: Clicking this button once is enough.",
+      "title": "Add document attribute to past daily notes"
+    },
+    "WeatherCity": {
+      "placeholder": "e.g. Shanghai / Hangzhou",
+      "text": "City used to query the weather; leave blank to roughly locate by IP, which may be inaccurate, so filling it manually is recommended",
+      "title": "Weather city"
+    },
+    "name": "Setting",
+    "update": {
+      "button": "Update",
+      "text": "Update the status of the notebook when the notebook configuration changes",
+      "title": "Update Status"
+    }
+  },
+  "SettingGroups": {
+    "dailynote": "Daily Note",
+    "enable": "Enable",
+    "hero": "Weather Card",
+    "interact": "Interact",
+    "reservation": "Reservation"
+  },
+  "TrashBinDocContent": "- This is a trash bin document created by the \"Daily Note Today\" plugin.\n- The reason you see this document is that you used the \"Move to Trash\" feature in the plugin to automatically handle duplicate daily note documents.\n- All documents under this document are daily notes that were previously detected as duplicate documents by the \"Daily Note Today\" plugin.\n- If you find this trash bin document bothersome, you can delete it entirely. The plugin will recreate the trash bin document when needed.",
+  "UpdateAll": "Notebook status updated",
+  "global_notebooks_ts": {
+    "default_notebook_closed": "Note: The default notebook is currently closed!",
+    "invalid_notebook_id_config": "You wrongly configured the notebook ID as the ID {1} of block \"{0}\"\"; the plugin has automatically adjusted the default notebook to the notebook where the block is located {2}"
+  },
+  "reserve_ts": {
+    "block_reservation": "Reserve the block to",
+    "manual_select_date": "Please select a reservation date manually; you can enable automatic date recognition in settings.",
+    "no_matched_date": "No matching date, you can select manually"
+  },
+  "toolbar_menu_ts": {
+    "err_get_user_notebook": "Error: Unable to obtain the notebook of the user's open daily note. Please keep at least one!"
+  }
+}
