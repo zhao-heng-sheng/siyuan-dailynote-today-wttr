@@ -1,7 +1,8 @@
 > **Fork notice** · This repository is based on [frostime/siyuan-dailynote-today](https://github.com/frostime/siyuan-dailynote-today) by frostime, licensed under GPL-3.0.
 >
 > **Changes in this fork (2026-11-30)**
-> - Primary weather source switched from `open-meteo` to `wttr.in` (`open-meteo` kept as fallback)
+> - Weather source priority changed to: **QWeather → wttr.in → Open-Meteo** (automatic fallback)
+> - New setting "QWeather API KEY": supply your own KEY to use QWeather as the primary source (KEY is stored locally only, never bundled in this repo)
 > - Network request timeout raised from 10s to 20s to avoid missing weather/cover on slow networks
 >
 > See [LICENSE](LICENSE).

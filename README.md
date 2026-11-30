@@ -1,7 +1,8 @@
 > **Fork 说明** · 本仓库基于 [frostime/siyuan-dailynote-today](https://github.com/frostime/siyuan-dailynote-today) 修改，原作者 frostime，遵循 GPL-3.0 许可证。
 >
 > **本分支修改（2026-11-30）**
-> - 天气主数据源由 `open-meteo` 切换为 `wttr.in`（`open-meteo` 降为兜底）
+> - 天气数据源优先级调整为：**和风天气（QWeather）→ wttr.in → Open-Meteo**，均为自动兜底
+> - 新增设置项「和风天气 API KEY」：填入自己的 KEY 即可用和风天气作为首选源（KEY 仅存本地，不随仓库分发）
 > - 网络请求超时由 10 秒放宽到 20 秒，避免弱网下天气与题头图获取失败
 >
 > 详见 [LICENSE](LICENSE)。
